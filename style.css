@@ -1,0 +1,487 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.flex{
+    display: flex;
+}
+
+body,html{
+    overflow-x: clip;
+}
+
+#hero-section{
+    position: relative;
+    z-index: 3;
+    background: linear-gradient(248.33deg, #8D287F 10.7%, #D15445 88.42%),
+linear-gradient(112.41deg, rgba(247, 182, 84, 0.2) 5.47%, rgba(225, 38, 84, 0.2) 93.64%);
+
+
+}
+.main-content{
+flex-direction: column;
+padding-top: 4rem;
+padding-left: 8rem;
+}
+.side-images{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5rem;
+
+}
+
+
+.deepak{
+    position: relative;
+}
+.deepak-gif{
+    
+    width: 4rem;
+    position: absolute;
+    left: 49px;
+    top: -8px;
+}
+.title{
+    align-items: center;
+}
+.title-text{
+    display: inline-block;
+    font-size: 7rem;
+    color: #fff;
+   text-shadow:  0px 5px 4px black;
+
+}
+
+.title-desc{
+    margin-top: 2rem;
+    color: #fff;
+    font-size: 2.8rem;
+    text-shadow:  0px 5px 4px black;
+}
+
+.buttons{
+    margin-top: 3rem;
+    gap: 3rem;
+}
+
+button{
+   width: 20rem;
+    padding: 1rem 1.75rem;
+    border-radius: 3rem;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: 500;
+    box-shadow:  0px 0px 10px 2px rgb(51 48 48);
+}
+button:hover{
+    cursor: pointer;
+}
+.btn-blessings{
+    background-color: #eb6c7a9e;
+    color: #fff;
+    text-shadow:  0px 3px 4px black;
+    border: 3px solid #fff;
+}
+
+.yellow-chakra{
+    /* align-items: center;
+    position: relative;
+    left: -19rem;
+    width: 16vw;
+    top: 3rem; */
+
+    width: 55.45rem;
+    height: 58.56rem;
+    
+    position: relative;
+    left: -26.875rem;
+
+}
+
+.yellow-chakra-img{
+  border-radius: 50%;
+   /* height: 90%; */
+    width: 46.3rem;
+    height: 45.38875rem;
+    position: absolute;
+    
+    top: 4.188125rem;
+    animation-name: rotateImg;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    
+}
+
+ @keyframes rotateImg {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+} 
+.bottom-images{
+    background: linear-gradient(248.33deg, #8D287F 10.7%, #D15445 88.42%),
+    linear-gradient(112.41deg, rgba(247, 182, 84, 0.2) 5.47%, rgba(225, 38, 84, 0.2) 93.64%);
+    text-align: end;
+    padding: 1rem;
+
+}
+.gif-container{
+   
+    /* margin: 0 auto; */
+    position: absolute;
+    display: none;
+    text-align: center;
+    left: 20%;
+
+}
+.gif-container img{
+    width:100%;
+}
+
+#blessing-section{
+    padding: 1rem;
+    background-color: #f2ddb4;
+    position: relative;
+    z-index: 2;
+   
+}
+.pink-chakra{
+    align-items: center;
+    position: relative;
+    width: 51.0625rem;
+    height: 50rem;
+    left: 24rem;
+   
+}
+
+
+.pink-chakra-img{
+    border-radius: 50%;
+      position: absolute;
+      top: 2.1875rem;
+      width: 46.3rem;
+      height: 45.38875rem;
+      animation-name: rotateImg;
+      animation-duration: 10s;
+      animation-iteration-count: infinite;
+      animation-timing-function: linear;
+      
+  }
+.mandap{
+    width: 54rem;
+    height: 45.161875rem;
+    padding: 2rem;
+    position: relative;
+}
+  .mandap-img{
+    position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+  }
+
+  .mandap-img-2{
+    width: 100%;
+    position: relative;
+    top: 4rem;
+
+  }
+
+  .leftBox{
+    width: 55.45rem;
+    height: 51.56rem;
+    background-color: #fedc63;
+    position: relative;
+    margin-left: -26.875rem;
+  }
+  .purple-chakra{
+    width: 46.3rem;
+    height: 38.38875rem;
+    position: absolute;
+    border-radius: 50%;
+    top: 4.188125rem;
+    animation-name: rotateImg;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+  }
+
+  .rightBox{
+    background: linear-gradient(111.68deg, #F9C159 5.34%, #FFAC6C 35.5%, #FC7D7B 66.36%, #ED6589 96.32%),
+linear-gradient(249.65deg, rgba(255, 162, 0, 0.2) 3.58%, rgba(230, 199, 140, 0.2) 36.38%, rgba(235, 188, 123, 0.2) 62.73%, rgba(237, 142, 170, 0.2) 96.04%);
+width: 70vw;
+
+padding: 4rem 3rem;
+position: relative;
+  }
+.thankyou-content{
+ background: linear-gradient(236.25deg, #481D6C 5.83%, #870551 92.63%);
+    ;
+color: #fff;
+    padding: 2rem;
+    height: 100%;
+    border-radius: 18px
+   
+}
+.rocket{
+    position: absolute;
+    top: 0;
+    left: -5rem;
+}
+.gifts{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.thankyou-title{
+ font-family: "Merriweather Sans", sans-serif;
+ font-size: 2.25rem;
+ line-height: 41px;
+ font-weight: 400;
+ 
+}
+.thankyou-desc {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    line-height: 2rem;
+    font-size: 1.625rem;
+}
+
+.footer{
+    position: absolute;
+    bottom: 0;
+    color: black;
+    font-size: 1.25rem;
+  line-height: 2.5rem;
+    
+}
+
+
+@media screen  and (max-width:1300px){
+    .hero-container{
+        flex-direction: column;
+    }
+
+    #blessing-section{
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+     .pink-chakra{
+    width: 23.9375rem;
+    height: 23.46625rem;
+        left: 0;
+        top:-14.375rem
+        
+    } 
+    .pink-chakra-img{
+        width: 23.9375rem;
+        height: 23.46625rem;
+    }
+    .mandap{
+        padding: 3rem;
+        top: -10rem;
+    } 
+    .mandap-img-2{
+
+        top: 3.5rem;
+    }
+    .yellow-chakra {
+        width: 100%;
+        height: 21.774375rem;
+        left: 0rem;
+        justify-content: center;
+        top: -15.149375rem;
+    }
+    .yellow-chakra-img{
+        width: 22.21125rem;
+        height:21.774375rem ;
+    }
+    .title-text{
+        font-size: 3.5rem;
+    }
+    .main-content{
+        padding-top: 0;
+        margin-top: -9rem;
+        padding-left: 0;
+    }
+    .title{
+        justify-content: center;
+        padding: 0.5rem;
+    
+    }
+    .deepak{
+        width: 6rem;
+    }
+    .deepak-gif{
+        width: 2rem;
+    left: 29px;
+    top: -4px;
+    }
+    .deepak-img{
+        width: 100%;
+    }
+    .title-desc{
+     padding: 2.8rem;
+        font-size: 2rem;
+      margin-top: 0;
+        font-weight: normal;
+    }
+    .buttons{
+        padding: 0 2rem;
+        flex-direction: column;
+    }
+    .btn-blessings{
+        width: 16rem;
+    }
+    .side-images{
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        flex-direction: row;
+    }
+    .bottom-images{
+       display: flex;
+       justify-content: space-around;
+    
+    }
+    .bottom-images img{
+        width: 25%;
+        height: 25%;
+    }
+    #thank-you{
+        flex-direction: column;
+        align-items: center;
+        background: linear-gradient(111.68deg, #F9C159 5.34%, #FFAC6C 35.5%, #FC7D7B 66.36%, #ED6589 96.32%), linear-gradient(249.65deg, rgba(255, 162, 0, 0.2) 3.58%, rgba(230, 199, 140, 0.2) 36.38%, rgba(235, 188, 123, 0.2) 62.73%, rgba(237, 142, 170, 0.2) 96.04%);
+    }
+
+    .leftBox{
+        width: 23.9375rem;
+        height: 21.774375rem;
+        left: 13rem;
+        justify-content: center;
+        top: -15.149375rem;
+        background: none;
+    }
+    .purple-chakra{
+        width: 23.9375rem;
+        height: 23.46625rem;
+    }
+    .rightBox{
+        top: -6rem;
+    }
+    .footer{
+        width: 100%;
+    }
+    .gifts{
+        bottom: 2rem;
+    }
+   
+   
+}
+
+@media screen  and (max-width:1200px){
+    .thankyou-desc{
+        font-size: 1.3rem;
+    }
+}
+
+@media screen  and (max-width:992px){
+    .gif-container{
+        left: 0;
+    }
+
+    .thankyou-desc{
+        gap: 1.5rem;
+    }
+    .rightBox{
+        width: 100vw;
+    }
+    /* .leftBox{
+        left: 24%;
+    } */
+    .rocket {
+       
+        top: -6.8rem;
+        left: 1rem;
+  
+
+} 
+}
+
+@media screen  and (max-width:900px){
+    .mandap{
+        width:95%;
+        height: 95%;
+        padding: 0.8rem;
+    }
+    .mandap-img-2{
+        top: 3rem;
+    }
+}
+
+@media screen  and (max-width:768px){
+    .gifts img{
+        width: 20%;
+    }
+    .gifts{
+        bottom: 4rem;
+        left: 4rem;
+    }
+}
+
+@media screen  and (max-width:576px){
+    /* .yellow-chakra{
+        top: -14rem;
+    } */
+    
+    .main-content{
+        margin-top: -12rem;
+    }
+  
+    .title-desc{
+        font-size: 1.45rem;
+    }
+    /* .leftBox{
+        left: 33%;
+    } */
+
+    button{
+        width: 14rem;
+    height: 2.748rem;
+    font-size: 1rem;
+    padding: 0;
+    }
+    .buttons{
+        gap: 1.5rem;
+    }
+    .bottom-images{
+        top: 63.5rem;
+    }
+    .thankyou-title{
+        font-size: 1.45rem;
+    }
+    .thankyou-desc{
+        font-size: 1rem;
+    }
+    .gifts{
+        display: none;
+    }
+    .rocket{
+        display: none;
+    }
+    .rightBox{
+        padding: 2rem 1rem;
+    }
+
+} 
+
